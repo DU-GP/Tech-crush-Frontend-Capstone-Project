@@ -682,7 +682,7 @@ img{
 
     height:220px;
 
-    background: url(Music.jpg) no-repeat;
+    background: url() no-repeat;
 
     display:flex;
 
@@ -700,7 +700,7 @@ img{
 
     height:220px;
 
-    background: url(Tech.jpg) no-repeat;
+    background: url() no-repeat;
 
     display:flex;
 
@@ -718,7 +718,7 @@ img{
 
     height:220px;
 
-    background: url(Conference.jpg) no-repeat;
+    background: url() no-repeat;
 
     display:flex;
 
@@ -736,7 +736,7 @@ img{
 
     height:220px;
 
-    background: url(Banner_image.jpg) no-repeat;
+    background: url() no-repeat;
 
     display:flex;
 
